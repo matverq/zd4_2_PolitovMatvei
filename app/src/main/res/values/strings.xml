@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Criminal Intent</string>
+    <string name="crime_title_hint">Enter a title for the crime.</string>
+    <string name="crime_title_label">Title</string>
+    <string name="crime_details_label">Details</string>
+    <string name="crime_solved_label">Solved</string>
+    <string name="Chosp">Chose Suspect</string>
+    <string name="Sendcm">Send crime report</string>
+    <string name="Time">Wed Nov 14 11:56 Est 2018</string>
+</resources>
